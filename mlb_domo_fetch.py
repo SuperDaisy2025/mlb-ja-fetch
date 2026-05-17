@@ -89,7 +89,7 @@ logger = setup_logging()
 PLAYERS = [
     {"id": 660271, "name_ja": "大谷翔平",       "name_en": "Shohei Ohtani",       "team": "LAD", "is_batter": True,  "is_pitcher": True},
     {"id": 673548, "name_ja": "鈴木誠也",       "name_en": "Seiya Suzuki",         "team": "CHC", "is_batter": True,  "is_pitcher": False},
-    {"id": 646240, "name_ja": "吉田正尚",       "name_en": "Masataka Yoshida",     "team": "BOS", "is_batter": True,  "is_pitcher": False},
+    {"id": 807799, "name_ja": "吉田正尚", "name_en": "Masataka Yoshida", "team": "BOS", "is_batter": True,  "is_pitcher": False},
     {"id": 808959, "name_ja": "村上宗隆",       "name_en": "Munetaka Murakami",    "team": "CWS", "is_batter": True,  "is_pitcher": False},
     {"id": 672960, "name_ja": "岡本和真",       "name_en": "Kazuma Okamoto",       "team": "TOR", "is_batter": True,  "is_pitcher": False},
     {"id": 808967, "name_ja": "山本由伸",       "name_en": "Yoshinobu Yamamoto",   "team": "LAD", "is_batter": False, "is_pitcher": True},
@@ -98,7 +98,7 @@ PLAYERS = [
     {"id": 579328, "name_ja": "菊池雄星",       "name_en": "Yusei Kikuchi",        "team": "LAA", "is_batter": False, "is_pitcher": True},
     {"id": 673540, "name_ja": "千賀滉大",       "name_en": "Kodai Senga",          "team": "NYM", "is_batter": False, "is_pitcher": True},
     {"id": 684007, "name_ja": "今永昇太",       "name_en": "Shota Imanaga",        "team": "CHC", "is_batter": False, "is_pitcher": True},
-    {"id": 669022, "name_ja": "松井裕樹",       "name_en": "Yuki Matsui",          "team": "SD",  "is_batter": False, "is_pitcher": True},
+    {"id": 673513, "name_ja": "松井裕樹", "name_en": "Yuki Matsui",       "team": "SD",  "is_batter": False, "is_pitcher": True},
     {"id": 608372, "name_ja": "菅野智之",       "name_en": "Tomoyuki Sugano",      "team": "COL", "is_batter": False, "is_pitcher": True},
 ]
 
